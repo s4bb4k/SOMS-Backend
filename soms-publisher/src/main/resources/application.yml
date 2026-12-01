@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: soms-publisher
+  main:
+    web-application-type: none

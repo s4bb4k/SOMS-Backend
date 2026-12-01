@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: soms-api
+
+server:
+  port: 8080
+
+aws:
+  region: ${AWS_REGION:us-east-2}
+  dynamodb:
+    table-name: ${ORDERS_TABLE_NAME:soms-dev-orders}

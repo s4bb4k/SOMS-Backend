@@ -1,5 +1,19 @@
 spring:
   application:
     name: soms-publisher
+
   main:
     web-application-type: none
+
+  cloud:
+    function:
+      definition: dynamoDbStreamFunction
+
+aws:
+  region: ${AWS_REGION:us-east-2}
+
+  dynamodb:
+    table-name: ${ORDERS_TABLE_NAME:soms-dev-orders}
+
+  eventbridge:
+    bus-name: ${EVENT_BUS_NAME:soms-dev-events}

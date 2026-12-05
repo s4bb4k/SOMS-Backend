@@ -1,0 +1,53 @@
+{
+  "Records": [
+    {
+      "eventID": "test-order-insert-001",
+      "eventName": "INSERT",
+      "eventVersion": "1.1",
+      "eventSource": "aws:dynamodb",
+      "awsRegion": "us-east-2",
+      "dynamodb": {
+        "Keys": {
+          "PK": {
+            "S": "ORDER#TEST-001"
+          },
+          "SK": {
+            "S": "METADATA"
+          }
+        },
+        "NewImage": {
+          "PK": {
+            "S": "ORDER#TEST-001"
+          },
+          "SK": {
+            "S": "METADATA"
+          },
+          "entityType": {
+            "S": "ORDER"
+          },
+          "orderId": {
+            "S": "TEST-001"
+          },
+          "customerId": {
+            "S": "C001"
+          },
+          "productId": {
+            "S": "P001"
+          },
+          "quantity": {
+            "N": "2"
+          },
+          "status": {
+            "S": "PENDING"
+          },
+          "version": {
+            "N": "1"
+          }
+        },
+        "SequenceNumber": "100000000000000000001",
+        "SizeBytes": 256,
+        "StreamViewType": "NEW_IMAGE"
+      }
+    }
+  ]
+}

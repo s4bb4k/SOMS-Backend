@@ -9,3 +9,33 @@ target/
 *.tfvars
 *.tfplan
 *.log
+
+# Terraform local directory
+.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Terraform plans
+*.tfplan
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local configuration
+.terraformrc
+terraform.rc
+
+# Sensitive variables
+*.secret.tfvars
+
+# Lambda test responses
+tests/*-response.json

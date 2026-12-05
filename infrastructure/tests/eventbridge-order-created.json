@@ -1,0 +1,8 @@
+[
+  {
+    "Source": "soms.orders",
+    "DetailType": "ORDER_CREATED",
+    "Detail": "{\"eventId\":\"TEST-EVENT-001\",\"orderId\":\"TEST-ORDER-001\",\"eventType\":\"ORDER_CREATED\",\"createdAt\":\"2026-12-05T23:30:00Z\"}",
+    "EventBusName": "soms-dev-events"
+  }
+]

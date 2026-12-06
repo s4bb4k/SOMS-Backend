@@ -1,0 +1,103 @@
+@startuml SOMS_Architecture
+
+!define AWSPuml https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/v20.0/dist
+
+!include AWSPuml/AWSCommon.puml
+!include AWSPuml/Groups/AWSCloud.puml
+!include AWSPuml/SecurityIdentityCompliance/Cognito.puml
+!include AWSPuml/NetworkingContentDelivery/APIGateway.puml
+!include AWSPuml/Compute/Lambda.puml
+!include AWSPuml/Database/DynamoDB.puml
+!include AWSPuml/Database/DynamoDBStreams.puml
+!include AWSPuml/ApplicationIntegration/EventBridge.puml
+!include AWSPuml/ApplicationIntegration/SimpleQueueService.puml
+!include AWSPuml/ApplicationIntegration/SimpleNotificationService.puml
+!include AWSPuml/ManagementGovernance/CloudWatch.puml
+
+title SOMS - Arquitectura distribuida serverless
+
+left to right direction
+
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam linetype ortho
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam nodesep 45
+skinparam ranksep 55
+
+actor "Cliente REST" as client
+
+AWSCloudGroup(cloud, "AWS Cloud - us-east-2") {
+
+    Cognito(cognito, "Amazon Cognito", "Autenticacion JWT")
+
+    APIGateway(gateway, "API Gateway", "HTTP API")
+
+    Lambda(api, "Lambda API", "Java 21 / Spring Boot")
+
+    DynamoDB(database, "DynamoDB", "Orders + Transactional Outbox")
+
+    DynamoDBStreams(streams, "DynamoDB Streams", "NEW_IMAGE")
+
+    Lambda(publisher, "Lambda Publisher", "Publicacion de eventos")
+
+    EventBridge(bus, "EventBridge", "ORDER_CREATED")
+
+    SimpleQueueService(queue, "SQS Standard", "Cola de pedidos")
+
+    Lambda(worker, "Lambda Worker", "Procesamiento idempotente")
+
+    SimpleQueueService(dlq, "Dead Letter Queue", "Mensajes fallidos")
+
+    CloudWatch(monitoring, "CloudWatch", "Logs, metricas y alarmas")
+
+    SimpleNotificationService(sns, "Amazon SNS", "Notificaciones")
+}
+
+actor "Administrador" as admin
+
+client --> cognito : Autenticacion
+cognito --> client : Access Token
+
+client --> gateway : POST /orders\nGET /orders/{id}
+gateway ..> cognito : Validacion JWT
+gateway --> api : Invocacion HTTP
+
+api --> database : Escritura atomica\nConsulta de pedidos
+
+database --> streams : Cambios
+streams --> publisher : Eventos Outbox
+
+publisher --> bus : PutEvents
+publisher ..> database : Outbox PUBLISHED
+
+bus --> queue : ORDER_CREATED
+
+queue --> worker : Consumo de mensajes
+
+worker --> database : COMPLETED\nActualizacion condicional
+
+queue --> dlq : 5 intentos fallidos
+
+api ..> monitoring
+publisher ..> monitoring
+worker ..> monitoring
+gateway ..> monitoring
+queue ..> monitoring
+dlq ..> monitoring
+
+monitoring --> sns : Alarmas
+sns --> admin : Correo electronico
+
+legend bottom
+    |= Elemento |= Configuracion |
+    | Runtime Lambda | Java 21 |
+    | Memoria Lambda | 512 MB |
+    | Timeout Lambda | 30 segundos |
+    | Persistencia | DynamoDB On-Demand |
+    | Mensajeria | SQS Standard |
+    | Infraestructura | Terraform |
+endlegend
+
+@enduml

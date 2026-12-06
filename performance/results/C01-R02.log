@@ -1,0 +1,2 @@
+[36mINFO[0m[0000] {"runId":"C01-R02","vu":1,"orderId":"ec7a7094-5357-4c61-903a-786a4cf69336","result":"ACCEPTED","acceptanceMs":341.5251} 
+[36mINFO[0m[0002] {"runId":"C01-R02","vu":1,"orderId":"ec7a7094-5357-4c61-903a-786a4cf69336","result":"COMPLETED","acceptanceMs":341.5251,"completionMs":2755,"processingMs":2161,"recovered":true} 

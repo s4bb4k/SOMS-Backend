@@ -1,14 +1,16 @@
+# Java / Maven
 target/
+*.class
+
+# IntelliJ IDEA
 .idea/
 *.iml
+
+# Environment variables and credentials
 .env
 .env.*
+!.env.example
 .aws/
-.terraform/
-*.tfstate*
-*.tfvars
-*.tfplan
-*.log
 
 # Terraform local directory
 .terraform/
@@ -17,25 +19,37 @@ target/
 *.tfstate
 *.tfstate.*
 
-# Crash logs
-crash.log
-crash.*.log
+# Terraform variables
+*.tfvars
+*.tfvars.json
+!*.example.tfvars
 
 # Terraform plans
 *.tfplan
 
-# Local overrides
+# Terraform local overrides
 override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
 
-# Local configuration
+# Terraform local configuration
 .terraformrc
 terraform.rc
 
-# Sensitive variables
-*.secret.tfvars
+# Crash logs
+crash.log
+crash.*.log
+
+# Application logs
+*.log
+
+# Performance test evidence
+!performance/results/*.log
 
 # Lambda test responses
 tests/*-response.json
+
+# Operating system files
+.DS_Store
+Thumbs.db

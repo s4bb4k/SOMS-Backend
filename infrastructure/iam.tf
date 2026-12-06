@@ -159,3 +159,63 @@ resource "aws_iam_role_policy_attachment" "worker_logs" {
 
   policy_arn = "arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
 }
+
+# ==================================================
+# Lambda API IAM Role
+# ==================================================
+
+resource "aws_iam_role" "api" {
+  name = "${var.project_name}-${var.environment}-api-role"
+
+  assume_role_policy = jsonencode({
+    Version = "2012-10-17"
+
+    Statement = [{
+      Effect = "Allow"
+
+      Principal = {
+        Service = "lambda.amazonaws.com"
+      }
+
+      Action = "sts:AssumeRole"
+    }]
+  })
+}
+
+# ==================================================
+# Lambda API IAM Policy
+# ==================================================
+
+resource "aws_iam_role_policy" "api" {
+  name = "${var.project_name}-${var.environment}-api-policy"
+
+  role = aws_iam_role.api.id
+
+  policy = jsonencode({
+    Version = "2012-10-17"
+
+    Statement = [
+      {
+        Sid    = "OrderPersistence"
+        Effect = "Allow"
+
+        Action = [
+          "dynamodb:GetItem",
+          "dynamodb:PutItem"
+        ]
+
+        Resource = aws_dynamodb_table.orders.arn
+      }
+    ]
+  })
+}
+
+# ==================================================
+# Lambda API CloudWatch Permissions
+# ==================================================
+
+resource "aws_iam_role_policy_attachment" "api_logs" {
+  role = aws_iam_role.api.name
+
+  policy_arn = "arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+}

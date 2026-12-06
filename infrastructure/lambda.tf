@@ -100,3 +100,52 @@ resource "aws_lambda_function" "worker" {
     aws_cloudwatch_log_group.worker
   ]
 }
+
+# ==================================================
+# Lambda API CloudWatch Log Group
+# ==================================================
+
+resource "aws_cloudwatch_log_group" "api" {
+  name              = "/aws/lambda/${var.project_name}-${var.environment}-api"
+  retention_in_days = 7
+}
+
+# ==================================================
+# Lambda API
+# ==================================================
+
+resource "aws_lambda_function" "api" {
+  function_name = "${var.project_name}-${var.environment}-api"
+
+  role    = aws_iam_role.api.arn
+  runtime = "java21"
+
+  handler = "com.soms.api.adapter.in.lambda.ApiLambdaHandler::handleRequest"
+
+  architectures = ["x86_64"]
+
+  memory_size = 512
+  timeout     = 30
+
+  filename = "${path.module}/../soms-api/target/soms-api-0.0.1-SNAPSHOT-aws.jar"
+
+  source_code_hash = filebase64sha256(
+    "${path.module}/../soms-api/target/soms-api-0.0.1-SNAPSHOT-aws.jar"
+  )
+
+  ephemeral_storage {
+    size = 512
+  }
+
+  environment {
+    variables = {
+      ORDERS_TABLE_NAME = aws_dynamodb_table.orders.name
+    }
+  }
+
+  depends_on = [
+    aws_iam_role_policy.api,
+    aws_iam_role_policy_attachment.api_logs,
+    aws_cloudwatch_log_group.api
+  ]
+}

@@ -141,3 +141,93 @@ output "worker_event_source_mapping_state" {
   description = "State of the SQS event source mapping"
   value       = aws_lambda_event_source_mapping.worker.state
 }
+
+output "api_role_name" {
+  description = "IAM role name for Lambda API"
+  value       = aws_iam_role.api.name
+}
+
+output "api_role_arn" {
+  description = "IAM role ARN for Lambda API"
+  value       = aws_iam_role.api.arn
+}
+
+output "api_function_name" {
+  description = "API Lambda function name"
+  value       = aws_lambda_function.api.function_name
+}
+
+output "api_function_arn" {
+  description = "API Lambda function ARN"
+  value       = aws_lambda_function.api.arn
+}
+
+output "api_log_group_name" {
+  description = "API CloudWatch log group name"
+  value       = aws_cloudwatch_log_group.api.name
+}
+
+output "api_gateway_id" {
+  description = "HTTP API Gateway ID"
+  value       = aws_apigatewayv2_api.orders.id
+}
+
+output "api_gateway_url" {
+  description = "SOMS public API endpoint"
+  value       = aws_apigatewayv2_api.orders.api_endpoint
+}
+
+output "api_gateway_stage" {
+  description = "HTTP API Gateway deployment stage"
+  value       = aws_apigatewayv2_stage.default.name
+}
+
+output "cognito_user_pool_id" {
+  description = "Cognito User Pool ID"
+  value       = aws_cognito_user_pool.users.id
+}
+
+output "cognito_client_id" {
+  description = "Cognito App Client ID"
+  value       = aws_cognito_user_pool_client.api.id
+}
+
+output "cognito_issuer" {
+  description = "Cognito JWT issuer URL"
+  value       = "https://cognito-idp.${var.aws_region}.amazonaws.com/${aws_cognito_user_pool.users.id}"
+}
+
+output "api_gateway_authorizer_id" {
+  description = "Cognito JWT Authorizer ID"
+  value       = aws_apigatewayv2_authorizer.cognito.id
+}
+
+output "alerts_topic_arn" {
+  description = "SNS alerts topic ARN"
+  value       = aws_sns_topic.alerts.arn
+}
+
+output "alerts_topic_name" {
+  description = "SNS alerts topic name"
+  value       = aws_sns_topic.alerts.name
+}
+
+output "dlq_alarm_name" {
+  description = "CloudWatch DLQ alarm name"
+  value       = aws_cloudwatch_metric_alarm.orders_dlq.alarm_name
+}
+
+output "publisher_errors_alarm_name" {
+  description = "CloudWatch publisher errors alarm name"
+  value       = aws_cloudwatch_metric_alarm.publisher_errors.alarm_name
+}
+
+output "worker_errors_alarm_name" {
+  description = "CloudWatch worker errors alarm name"
+  value       = aws_cloudwatch_metric_alarm.worker_errors.alarm_name
+}
+
+output "cloudwatch_dashboard_name" {
+  description = "SOMS monitoring dashboard name"
+  value       = aws_cloudwatch_dashboard.soms.dashboard_name
+}

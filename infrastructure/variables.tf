@@ -21,3 +21,8 @@ variable "environment" {
   type        = string
   default     = "dev"
 }
+
+variable "alert_email" {
+  description = "Email for SOMS monitoring alerts"
+  type        = string
+}

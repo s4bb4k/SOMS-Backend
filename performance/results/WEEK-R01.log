@@ -1,0 +1,379 @@
+[36mINFO[0m[0000] {"runId":"WEEK-R01","day":"lunes","orderId":"b5b33f47-50ad-4fc1-9dce-2a57d88b1e61","result":"ACCEPTED","acceptanceMs":265.4293} 
+[36mINFO[0m[0003] {"runId":"WEEK-R01","day":"lunes","orderId":"b5b33f47-50ad-4fc1-9dce-2a57d88b1e61","result":"COMPLETED","acceptanceMs":265.4293,"completionMs":3023,"processingMs":2501,"recovered":true} 
+[36mINFO[0m[0006] {"runId":"WEEK-R01","day":"lunes","orderId":"78d06ad1-c13b-451f-83a5-8194f6f21ce8","result":"ACCEPTED","acceptanceMs":154.4453} 
+[36mINFO[0m[0008] {"runId":"WEEK-R01","day":"lunes","orderId":"78d06ad1-c13b-451f-83a5-8194f6f21ce8","result":"COMPLETED","acceptanceMs":154.4453,"completionMs":2104,"processingMs":1743,"recovered":true} 
+[36mINFO[0m[0012] {"runId":"WEEK-R01","day":"lunes","orderId":"977d5b74-8acd-4833-a8c5-284cf6904ed6","result":"ACCEPTED","acceptanceMs":142.8572} 
+[36mINFO[0m[0014] {"runId":"WEEK-R01","day":"lunes","orderId":"977d5b74-8acd-4833-a8c5-284cf6904ed6","result":"COMPLETED","acceptanceMs":142.8572,"completionMs":2160,"processingMs":1817,"recovered":true} 
+[36mINFO[0m[0018] {"runId":"WEEK-R01","day":"lunes","orderId":"90215ede-8c8a-44b3-b6b2-17fe9983a360","result":"ACCEPTED","acceptanceMs":152.6941} 
+[36mINFO[0m[0021] {"runId":"WEEK-R01","day":"lunes","orderId":"90215ede-8c8a-44b3-b6b2-17fe9983a360","result":"COMPLETED","acceptanceMs":152.6941,"completionMs":2919,"processingMs":2554,"recovered":true} 
+[36mINFO[0m[0024] {"runId":"WEEK-R01","day":"lunes","orderId":"7e074316-7c9e-4364-bf7d-09503587c40f","result":"ACCEPTED","acceptanceMs":156.2844} 
+[36mINFO[0m[0026] {"runId":"WEEK-R01","day":"lunes","orderId":"7e074316-7c9e-4364-bf7d-09503587c40f","result":"COMPLETED","acceptanceMs":156.2844,"completionMs":1885,"processingMs":1523,"recovered":true} 
+[36mINFO[0m[0030] {"runId":"WEEK-R01","day":"lunes","orderId":"b211da8e-8533-4ba9-ae2a-c4fe7a64267b","result":"ACCEPTED","acceptanceMs":138.4797} 
+[36mINFO[0m[0032] {"runId":"WEEK-R01","day":"lunes","orderId":"b211da8e-8533-4ba9-ae2a-c4fe7a64267b","result":"COMPLETED","acceptanceMs":138.4797,"completionMs":2487,"processingMs":2139,"recovered":true} 
+[36mINFO[0m[0036] {"runId":"WEEK-R01","day":"lunes","orderId":"df621a9a-92cf-4632-be29-8ac84fe54473","result":"ACCEPTED","acceptanceMs":152.4049} 
+[36mINFO[0m[0038] {"runId":"WEEK-R01","day":"lunes","orderId":"df621a9a-92cf-4632-be29-8ac84fe54473","result":"COMPLETED","acceptanceMs":152.4049,"completionMs":2183,"processingMs":1821,"recovered":true} 
+[36mINFO[0m[0042] {"runId":"WEEK-R01","day":"lunes","orderId":"d52b132b-43de-4cd0-8117-cbc0d9ef2411","result":"ACCEPTED","acceptanceMs":153.7207} 
+[36mINFO[0m[0045] {"runId":"WEEK-R01","day":"lunes","orderId":"d52b132b-43de-4cd0-8117-cbc0d9ef2411","result":"COMPLETED","acceptanceMs":153.7207,"completionMs":3167,"processingMs":2801,"recovered":true} 
+[36mINFO[0m[0048] {"runId":"WEEK-R01","day":"lunes","orderId":"85013e5e-89cc-4885-946b-b95b6d1b926f","result":"ACCEPTED","acceptanceMs":155.009} 
+[36mINFO[0m[0050] {"runId":"WEEK-R01","day":"lunes","orderId":"85013e5e-89cc-4885-946b-b95b6d1b926f","result":"COMPLETED","acceptanceMs":155.009,"completionMs":2469,"processingMs":2104,"recovered":true} 
+[36mINFO[0m[0054] {"runId":"WEEK-R01","day":"lunes","orderId":"3a4f78c5-6f0e-47a0-9dcb-ab85a60d9330","result":"ACCEPTED","acceptanceMs":142.3118} 
+[36mINFO[0m[0057] {"runId":"WEEK-R01","day":"lunes","orderId":"3a4f78c5-6f0e-47a0-9dcb-ab85a60d9330","result":"COMPLETED","acceptanceMs":142.3118,"completionMs":3368,"processingMs":3021,"recovered":true} 
+[36mINFO[0m[0060] {"runId":"WEEK-R01","day":"martes","orderId":"f430f978-e372-4052-bb15-c59091318174","result":"ACCEPTED","acceptanceMs":139.8832} 
+[36mINFO[0m[0062] {"runId":"WEEK-R01","day":"martes","orderId":"f430f978-e372-4052-bb15-c59091318174","result":"COMPLETED","acceptanceMs":139.8832,"completionMs":2723,"processingMs":2369,"recovered":true} 
+[36mINFO[0m[0063] {"runId":"WEEK-R01","day":"martes","orderId":"603d75b7-8950-453a-be53-50a1c45333b5","result":"ACCEPTED","acceptanceMs":140.47} 
+[36mINFO[0m[0064] {"runId":"WEEK-R01","day":"martes","orderId":"603d75b7-8950-453a-be53-50a1c45333b5","result":"COMPLETED","acceptanceMs":140.47,"completionMs":1623,"processingMs":1277,"recovered":true} 
+[36mINFO[0m[0066] {"runId":"WEEK-R01","day":"martes","orderId":"467adf54-ae9e-4ea9-9d6c-40a0a467957f","result":"ACCEPTED","acceptanceMs":139.149} 
+[36mINFO[0m[0068] {"runId":"WEEK-R01","day":"martes","orderId":"467adf54-ae9e-4ea9-9d6c-40a0a467957f","result":"COMPLETED","acceptanceMs":139.149,"completionMs":2408,"processingMs":2064,"recovered":true} 
+[36mINFO[0m[0069] {"runId":"WEEK-R01","day":"martes","orderId":"9fa50918-17ad-4546-b759-efc939e36740","result":"ACCEPTED","acceptanceMs":140.0853} 
+[36mINFO[0m[0070] {"runId":"WEEK-R01","day":"martes","orderId":"9fa50918-17ad-4546-b759-efc939e36740","result":"COMPLETED","acceptanceMs":140.0853,"completionMs":1485,"processingMs":1134,"recovered":true} 
+[36mINFO[0m[0072] {"runId":"WEEK-R01","day":"martes","orderId":"abbce807-9671-45d3-8901-47b69442ccb7","result":"ACCEPTED","acceptanceMs":147.6072} 
+[36mINFO[0m[0074] {"runId":"WEEK-R01","day":"martes","orderId":"abbce807-9671-45d3-8901-47b69442ccb7","result":"COMPLETED","acceptanceMs":147.6072,"completionMs":2109,"processingMs":1745,"recovered":true} 
+[36mINFO[0m[0075] {"runId":"WEEK-R01","day":"martes","orderId":"cf25a26c-d7b9-4da8-9aad-c47fe20ea2c9","result":"ACCEPTED","acceptanceMs":147.6743} 
+[36mINFO[0m[0077] {"runId":"WEEK-R01","day":"martes","orderId":"cf25a26c-d7b9-4da8-9aad-c47fe20ea2c9","result":"COMPLETED","acceptanceMs":147.6743,"completionMs":2023,"processingMs":1657,"recovered":true} 
+[36mINFO[0m[0078] {"runId":"WEEK-R01","day":"martes","orderId":"f3a21eb4-e8ff-41f1-9a3e-0a815eedeec4","result":"ACCEPTED","acceptanceMs":135.3468} 
+[36mINFO[0m[0081] {"runId":"WEEK-R01","day":"martes","orderId":"f3a21eb4-e8ff-41f1-9a3e-0a815eedeec4","result":"COMPLETED","acceptanceMs":135.3468,"completionMs":2982,"processingMs":2646,"recovered":true} 
+[36mINFO[0m[0081] {"runId":"WEEK-R01","day":"martes","orderId":"1700b805-1de7-4d2b-8c2d-b1d4c2eff225","result":"ACCEPTED","acceptanceMs":135.7325} 
+[36mINFO[0m[0084] {"runId":"WEEK-R01","day":"martes","orderId":"1700b805-1de7-4d2b-8c2d-b1d4c2eff225","result":"COMPLETED","acceptanceMs":135.7325,"completionMs":2947,"processingMs":2613,"recovered":true} 
+[36mINFO[0m[0084] {"runId":"WEEK-R01","day":"martes","orderId":"3d4636e2-51d2-40ab-920d-727612633365","result":"ACCEPTED","acceptanceMs":146.8776} 
+[36mINFO[0m[0085] {"runId":"WEEK-R01","day":"martes","orderId":"3d4636e2-51d2-40ab-920d-727612633365","result":"COMPLETED","acceptanceMs":146.8776,"completionMs":1750,"processingMs":1385,"recovered":true} 
+[36mINFO[0m[0087] {"runId":"WEEK-R01","day":"martes","orderId":"aad4762e-d68a-4087-ad70-1c5247485e1b","result":"ACCEPTED","acceptanceMs":148.2257} 
+[36mINFO[0m[0090] {"runId":"WEEK-R01","day":"martes","orderId":"12326d07-9566-4abe-97bb-676bb8252f19","result":"ACCEPTED","acceptanceMs":138.3231} 
+[36mINFO[0m[0090] {"runId":"WEEK-R01","day":"martes","orderId":"aad4762e-d68a-4087-ad70-1c5247485e1b","result":"COMPLETED","acceptanceMs":148.2257,"completionMs":3270,"processingMs":2906,"recovered":true} 
+[36mINFO[0m[0092] {"runId":"WEEK-R01","day":"martes","orderId":"12326d07-9566-4abe-97bb-676bb8252f19","result":"COMPLETED","acceptanceMs":138.3231,"completionMs":2607,"processingMs":2469,"recovered":true} 
+[36mINFO[0m[0093] {"runId":"WEEK-R01","day":"martes","orderId":"cd407f55-5fd6-4300-bdf0-24c3fcacf6e3","result":"ACCEPTED","acceptanceMs":144.2729} 
+[36mINFO[0m[0096] {"runId":"WEEK-R01","day":"martes","orderId":"9aac11b6-1074-4d7b-9dc6-8f2384591ba7","result":"ACCEPTED","acceptanceMs":137.5777} 
+[36mINFO[0m[0096] {"runId":"WEEK-R01","day":"martes","orderId":"cd407f55-5fd6-4300-bdf0-24c3fcacf6e3","result":"COMPLETED","acceptanceMs":144.2729,"completionMs":3302,"processingMs":3157,"recovered":true} 
+[36mINFO[0m[0098] {"runId":"WEEK-R01","day":"martes","orderId":"9aac11b6-1074-4d7b-9dc6-8f2384591ba7","result":"COMPLETED","acceptanceMs":137.5777,"completionMs":2425,"processingMs":2288,"recovered":true} 
+[36mINFO[0m[0099] {"runId":"WEEK-R01","day":"martes","orderId":"801b081c-3d6c-4808-806f-0f2c3d7c7639","result":"ACCEPTED","acceptanceMs":146.8334} 
+[36mINFO[0m[0102] {"runId":"WEEK-R01","day":"martes","orderId":"58993336-3d11-46a0-b19c-8ce8708cc56d","result":"ACCEPTED","acceptanceMs":145.1354} 
+[36mINFO[0m[0102] {"runId":"WEEK-R01","day":"martes","orderId":"801b081c-3d6c-4808-806f-0f2c3d7c7639","result":"COMPLETED","acceptanceMs":146.8334,"completionMs":3067,"processingMs":2920,"recovered":true} 
+[36mINFO[0m[0104] {"runId":"WEEK-R01","day":"martes","orderId":"58993336-3d11-46a0-b19c-8ce8708cc56d","result":"COMPLETED","acceptanceMs":145.1354,"completionMs":2025,"processingMs":1880,"recovered":true} 
+[36mINFO[0m[0105] {"runId":"WEEK-R01","day":"martes","orderId":"3ba39304-ab1f-4630-a838-25e25bb0a0d8","result":"ACCEPTED","acceptanceMs":150.087} 
+[36mINFO[0m[0106] {"runId":"WEEK-R01","day":"martes","orderId":"3ba39304-ab1f-4630-a838-25e25bb0a0d8","result":"COMPLETED","acceptanceMs":150.087,"completionMs":1413,"processingMs":1263,"recovered":true} 
+[36mINFO[0m[0108] {"runId":"WEEK-R01","day":"martes","orderId":"277b1fb8-bacc-4254-8c04-7d2d85c29945","result":"ACCEPTED","acceptanceMs":160.5967} 
+[36mINFO[0m[0110] {"runId":"WEEK-R01","day":"martes","orderId":"277b1fb8-bacc-4254-8c04-7d2d85c29945","result":"COMPLETED","acceptanceMs":160.5967,"completionMs":1983,"processingMs":1823,"recovered":true} 
+[36mINFO[0m[0111] {"runId":"WEEK-R01","day":"martes","orderId":"238c43f5-4b17-4d3f-b9d1-89c9c8bdc687","result":"ACCEPTED","acceptanceMs":140.3507} 
+[36mINFO[0m[0114] {"runId":"WEEK-R01","day":"martes","orderId":"05a21be9-3f25-4dfa-81fa-12a0ae8a656e","result":"ACCEPTED","acceptanceMs":143.7608} 
+[36mINFO[0m[0114] {"runId":"WEEK-R01","day":"martes","orderId":"238c43f5-4b17-4d3f-b9d1-89c9c8bdc687","result":"COMPLETED","acceptanceMs":140.3507,"completionMs":3080,"processingMs":2940,"recovered":true} 
+[36mINFO[0m[0116] {"runId":"WEEK-R01","day":"martes","orderId":"05a21be9-3f25-4dfa-81fa-12a0ae8a656e","result":"COMPLETED","acceptanceMs":143.7608,"completionMs":2669,"processingMs":2526,"recovered":true} 
+[36mINFO[0m[0117] {"runId":"WEEK-R01","day":"martes","orderId":"f4ece2ca-d775-4004-a63d-3af2278669cc","result":"ACCEPTED","acceptanceMs":144.438} 
+[36mINFO[0m[0119] {"runId":"WEEK-R01","day":"martes","orderId":"f4ece2ca-d775-4004-a63d-3af2278669cc","result":"COMPLETED","acceptanceMs":144.438,"completionMs":2490,"processingMs":2346,"recovered":true} 
+[36mINFO[0m[0120] {"runId":"WEEK-R01","day":"martes","orderId":"1c5b9406-a860-47ef-9a61-dd3f8f207a93","result":"ACCEPTED","acceptanceMs":155.5499} 
+[36mINFO[0m[0120] {"runId":"WEEK-R01","day":"miercoles","orderId":"0db96dcf-d187-4bf2-a9d6-540c5036db5f","result":"ACCEPTED","acceptanceMs":151.4794} 
+[36mINFO[0m[0122] {"runId":"WEEK-R01","day":"miercoles","orderId":"ce9b6072-7e18-4510-b60c-904f6267dd61","result":"ACCEPTED","acceptanceMs":143.0647} 
+[36mINFO[0m[0122] {"runId":"WEEK-R01","day":"martes","orderId":"1c5b9406-a860-47ef-9a61-dd3f8f207a93","result":"COMPLETED","acceptanceMs":155.5499,"completionMs":2732,"processingMs":2576,"recovered":true} 
+[36mINFO[0m[0122] {"runId":"WEEK-R01","day":"miercoles","orderId":"0db96dcf-d187-4bf2-a9d6-540c5036db5f","result":"COMPLETED","acceptanceMs":151.4794,"completionMs":2824,"processingMs":2455,"recovered":true} 
+[36mINFO[0m[0123] {"runId":"WEEK-R01","day":"miercoles","orderId":"ce9b6072-7e18-4510-b60c-904f6267dd61","result":"COMPLETED","acceptanceMs":143.0647,"completionMs":1761,"processingMs":1405,"recovered":true} 
+[36mINFO[0m[0124] {"runId":"WEEK-R01","day":"miercoles","orderId":"2d589535-28d4-4336-84e1-41d54e5dff94","result":"ACCEPTED","acceptanceMs":137.8982} 
+[36mINFO[0m[0125] {"runId":"WEEK-R01","day":"miercoles","orderId":"2d589535-28d4-4336-84e1-41d54e5dff94","result":"COMPLETED","acceptanceMs":137.8982,"completionMs":1622,"processingMs":1281,"recovered":true} 
+[36mINFO[0m[0126] {"runId":"WEEK-R01","day":"miercoles","orderId":"762e9412-9980-458a-96c5-5328654e0051","result":"ACCEPTED","acceptanceMs":142.7939} 
+[36mINFO[0m[0128] {"runId":"WEEK-R01","day":"miercoles","orderId":"9a0ae0c7-530e-4aba-853a-2730ce788140","result":"ACCEPTED","acceptanceMs":139.8151} 
+[36mINFO[0m[0128] {"runId":"WEEK-R01","day":"miercoles","orderId":"762e9412-9980-458a-96c5-5328654e0051","result":"COMPLETED","acceptanceMs":142.7939,"completionMs":2465,"processingMs":2094,"recovered":true} 
+[36mINFO[0m[0130] {"runId":"WEEK-R01","day":"miercoles","orderId":"4ad65915-d393-4e7c-b925-74213139b82c","result":"ACCEPTED","acceptanceMs":143.2061} 
+[36mINFO[0m[0130] {"runId":"WEEK-R01","day":"miercoles","orderId":"9a0ae0c7-530e-4aba-853a-2730ce788140","result":"COMPLETED","acceptanceMs":139.8151,"completionMs":2826,"processingMs":2478,"recovered":true} 
+[36mINFO[0m[0131] {"runId":"WEEK-R01","day":"miercoles","orderId":"4ad65915-d393-4e7c-b925-74213139b82c","result":"COMPLETED","acceptanceMs":143.2061,"completionMs":1740,"processingMs":1392,"recovered":true} 
+[36mINFO[0m[0132] {"runId":"WEEK-R01","day":"miercoles","orderId":"620a340b-24b4-4fd6-8ad6-9f9da85c7f4b","result":"ACCEPTED","acceptanceMs":150.9232} 
+[36mINFO[0m[0133] {"runId":"WEEK-R01","day":"miercoles","orderId":"620a340b-24b4-4fd6-8ad6-9f9da85c7f4b","result":"COMPLETED","acceptanceMs":150.9232,"completionMs":1786,"processingMs":1389,"recovered":true} 
+[36mINFO[0m[0134] {"runId":"WEEK-R01","day":"miercoles","orderId":"edd2c679-dae9-45d0-ab26-251bbb0755a6","result":"ACCEPTED","acceptanceMs":133.9821} 
+[36mINFO[0m[0136] {"runId":"WEEK-R01","day":"miercoles","orderId":"b339c030-68f5-4200-a6cc-95ae8dc71997","result":"ACCEPTED","acceptanceMs":143.2426} 
+[36mINFO[0m[0136] {"runId":"WEEK-R01","day":"miercoles","orderId":"edd2c679-dae9-45d0-ab26-251bbb0755a6","result":"COMPLETED","acceptanceMs":133.9821,"completionMs":2239,"processingMs":1906,"recovered":true} 
+[36mINFO[0m[0138] {"runId":"WEEK-R01","day":"miercoles","orderId":"c0d14d38-bcc5-4e88-abe7-67fb8eaacda2","result":"ACCEPTED","acceptanceMs":144.723} 
+[36mINFO[0m[0138] {"runId":"WEEK-R01","day":"miercoles","orderId":"b339c030-68f5-4200-a6cc-95ae8dc71997","result":"COMPLETED","acceptanceMs":143.2426,"completionMs":2701,"processingMs":2349,"recovered":true} 
+[36mINFO[0m[0140] {"runId":"WEEK-R01","day":"miercoles","orderId":"fc83a6b6-d508-4a9c-a600-04b6ce911b44","result":"ACCEPTED","acceptanceMs":139.4267} 
+[36mINFO[0m[0141] {"runId":"WEEK-R01","day":"miercoles","orderId":"c0d14d38-bcc5-4e88-abe7-67fb8eaacda2","result":"COMPLETED","acceptanceMs":144.723,"completionMs":3228,"processingMs":2861,"recovered":true} 
+[36mINFO[0m[0142] {"runId":"WEEK-R01","day":"miercoles","orderId":"e800b5cd-d6e0-4ccb-a114-3b348ec12bd6","result":"ACCEPTED","acceptanceMs":140.036} 
+[36mINFO[0m[0142] {"runId":"WEEK-R01","day":"miercoles","orderId":"fc83a6b6-d508-4a9c-a600-04b6ce911b44","result":"COMPLETED","acceptanceMs":139.4267,"completionMs":2204,"processingMs":2065,"recovered":true} 
+[36mINFO[0m[0143] {"runId":"WEEK-R01","day":"miercoles","orderId":"e800b5cd-d6e0-4ccb-a114-3b348ec12bd6","result":"COMPLETED","acceptanceMs":140.036,"completionMs":1683,"processingMs":1542,"recovered":true} 
+[36mINFO[0m[0144] {"runId":"WEEK-R01","day":"miercoles","orderId":"b47a75e1-3bc5-49b3-b64a-8045e103e63f","result":"ACCEPTED","acceptanceMs":140.5355} 
+[36mINFO[0m[0146] {"runId":"WEEK-R01","day":"miercoles","orderId":"9ea1ed58-7104-4f04-9a16-c3fa8e650dc6","result":"ACCEPTED","acceptanceMs":143.7405} 
+[36mINFO[0m[0147] {"runId":"WEEK-R01","day":"miercoles","orderId":"b47a75e1-3bc5-49b3-b64a-8045e103e63f","result":"COMPLETED","acceptanceMs":140.5355,"completionMs":3088,"processingMs":2948,"recovered":true} 
+[36mINFO[0m[0148] {"runId":"WEEK-R01","day":"miercoles","orderId":"10317cd3-2c9a-4052-862b-a44dca5a82ec","result":"ACCEPTED","acceptanceMs":139.7035} 
+[36mINFO[0m[0149] {"runId":"WEEK-R01","day":"miercoles","orderId":"9ea1ed58-7104-4f04-9a16-c3fa8e650dc6","result":"COMPLETED","acceptanceMs":143.7405,"completionMs":2888,"processingMs":2745,"recovered":true} 
+[36mINFO[0m[0150] {"runId":"WEEK-R01","day":"miercoles","orderId":"4602ad31-7022-43c7-93f0-7b87206dcde5","result":"ACCEPTED","acceptanceMs":140.0935} 
+[36mINFO[0m[0151] {"runId":"WEEK-R01","day":"miercoles","orderId":"10317cd3-2c9a-4052-862b-a44dca5a82ec","result":"COMPLETED","acceptanceMs":139.7035,"completionMs":3265,"processingMs":3125,"recovered":true} 
+[36mINFO[0m[0152] {"runId":"WEEK-R01","day":"miercoles","orderId":"e9651a1c-2646-4dc4-8224-f71499dee71b","result":"ACCEPTED","acceptanceMs":132.4078} 
+[36mINFO[0m[0152] {"runId":"WEEK-R01","day":"miercoles","orderId":"4602ad31-7022-43c7-93f0-7b87206dcde5","result":"COMPLETED","acceptanceMs":140.0935,"completionMs":2780,"processingMs":2640,"recovered":true} 
+[36mINFO[0m[0154] {"runId":"WEEK-R01","day":"miercoles","orderId":"a73327f5-1980-4dac-ad6f-47818b472fe0","result":"ACCEPTED","acceptanceMs":135.0488} 
+[36mINFO[0m[0154] {"runId":"WEEK-R01","day":"miercoles","orderId":"e9651a1c-2646-4dc4-8224-f71499dee71b","result":"COMPLETED","acceptanceMs":132.4078,"completionMs":2401,"processingMs":2269,"recovered":true} 
+[36mINFO[0m[0156] {"runId":"WEEK-R01","day":"miercoles","orderId":"3ea8533a-d754-4e4e-8d18-4242a8d5a749","result":"ACCEPTED","acceptanceMs":137.9687} 
+[36mINFO[0m[0157] {"runId":"WEEK-R01","day":"miercoles","orderId":"a73327f5-1980-4dac-ad6f-47818b472fe0","result":"COMPLETED","acceptanceMs":135.0488,"completionMs":3020,"processingMs":2884,"recovered":true} 
+[36mINFO[0m[0158] {"runId":"WEEK-R01","day":"miercoles","orderId":"d1a28055-eeef-4ed8-bbfb-289c053b2b53","result":"ACCEPTED","acceptanceMs":146.3429} 
+[36mINFO[0m[0159] {"runId":"WEEK-R01","day":"miercoles","orderId":"3ea8533a-d754-4e4e-8d18-4242a8d5a749","result":"COMPLETED","acceptanceMs":137.9687,"completionMs":3100,"processingMs":2963,"recovered":true} 
+[36mINFO[0m[0160] {"runId":"WEEK-R01","day":"miercoles","orderId":"753cd199-ee89-4e40-acec-77b911ae79e2","result":"ACCEPTED","acceptanceMs":144.5578} 
+[36mINFO[0m[0160] {"runId":"WEEK-R01","day":"miercoles","orderId":"d1a28055-eeef-4ed8-bbfb-289c053b2b53","result":"COMPLETED","acceptanceMs":146.3429,"completionMs":2256,"processingMs":2110,"recovered":true} 
+[36mINFO[0m[0162] {"runId":"WEEK-R01","day":"miercoles","orderId":"33f0c8c3-a4ee-4bc2-995f-e04bc585a3e4","result":"ACCEPTED","acceptanceMs":144.1594} 
+[36mINFO[0m[0163] {"runId":"WEEK-R01","day":"miercoles","orderId":"753cd199-ee89-4e40-acec-77b911ae79e2","result":"COMPLETED","acceptanceMs":144.5578,"completionMs":3289,"processingMs":3144,"recovered":true} 
+[36mINFO[0m[0164] {"runId":"WEEK-R01","day":"miercoles","orderId":"8e97f7e3-6c2d-4011-8536-77396e669897","result":"ACCEPTED","acceptanceMs":138.5237} 
+[36mINFO[0m[0164] {"runId":"WEEK-R01","day":"miercoles","orderId":"33f0c8c3-a4ee-4bc2-995f-e04bc585a3e4","result":"COMPLETED","acceptanceMs":144.1594,"completionMs":2454,"processingMs":2310,"recovered":true} 
+[36mINFO[0m[0166] {"runId":"WEEK-R01","day":"miercoles","orderId":"3cf396c1-eec2-4af5-a08b-0635a8256842","result":"ACCEPTED","acceptanceMs":140.1901} 
+[36mINFO[0m[0167] {"runId":"WEEK-R01","day":"miercoles","orderId":"8e97f7e3-6c2d-4011-8536-77396e669897","result":"COMPLETED","acceptanceMs":138.5237,"completionMs":3082,"processingMs":2944,"recovered":true} 
+[36mINFO[0m[0167] {"runId":"WEEK-R01","day":"miercoles","orderId":"3cf396c1-eec2-4af5-a08b-0635a8256842","result":"COMPLETED","acceptanceMs":140.1901,"completionMs":1326,"processingMs":1186,"recovered":true} 
+[36mINFO[0m[0168] {"runId":"WEEK-R01","day":"miercoles","orderId":"cd68b5da-cce7-49db-8353-2e15f9d5d8ad","result":"ACCEPTED","acceptanceMs":136.4649} 
+[36mINFO[0m[0170] {"runId":"WEEK-R01","day":"miercoles","orderId":"6e2f929d-c8be-41a5-a4aa-021008e44cd5","result":"ACCEPTED","acceptanceMs":142.8722} 
+[36mINFO[0m[0170] {"runId":"WEEK-R01","day":"miercoles","orderId":"cd68b5da-cce7-49db-8353-2e15f9d5d8ad","result":"COMPLETED","acceptanceMs":136.4649,"completionMs":2024,"processingMs":1888,"recovered":true} 
+[36mINFO[0m[0172] {"runId":"WEEK-R01","day":"miercoles","orderId":"40a889a3-2b89-4ab1-877c-10508e927e8f","result":"ACCEPTED","acceptanceMs":136.1705} 
+[36mINFO[0m[0172] {"runId":"WEEK-R01","day":"miercoles","orderId":"6e2f929d-c8be-41a5-a4aa-021008e44cd5","result":"COMPLETED","acceptanceMs":142.8722,"completionMs":2184,"processingMs":2042,"recovered":true} 
+[36mINFO[0m[0174] {"runId":"WEEK-R01","day":"miercoles","orderId":"40a889a3-2b89-4ab1-877c-10508e927e8f","result":"COMPLETED","acceptanceMs":136.1705,"completionMs":1901,"processingMs":1765,"recovered":true} 
+[36mINFO[0m[0174] {"runId":"WEEK-R01","day":"miercoles","orderId":"88a88acc-9f26-4672-a6ed-eb46d8a58580","result":"ACCEPTED","acceptanceMs":131.0127} 
+[36mINFO[0m[0176] {"runId":"WEEK-R01","day":"miercoles","orderId":"14d81588-e438-4cbc-807b-41306ae8e496","result":"ACCEPTED","acceptanceMs":134.4709} 
+[36mINFO[0m[0176] {"runId":"WEEK-R01","day":"miercoles","orderId":"88a88acc-9f26-4672-a6ed-eb46d8a58580","result":"COMPLETED","acceptanceMs":131.0127,"completionMs":2560,"processingMs":2429,"recovered":true} 
+[36mINFO[0m[0178] {"runId":"WEEK-R01","day":"miercoles","orderId":"0b03bb46-2145-409c-947a-501bf6284fe6","result":"ACCEPTED","acceptanceMs":150.8465} 
+[36mINFO[0m[0178] {"runId":"WEEK-R01","day":"miercoles","orderId":"14d81588-e438-4cbc-807b-41306ae8e496","result":"COMPLETED","acceptanceMs":134.4709,"completionMs":2510,"processingMs":2375,"recovered":true} 
+[36mINFO[0m[0180] {"runId":"WEEK-R01","day":"miercoles","orderId":"6e8b3453-df4e-4cf4-b80e-e29b75a09059","result":"ACCEPTED","acceptanceMs":137.8884} 
+[36mINFO[0m[0180] {"runId":"WEEK-R01","day":"jueves","orderId":"4525ae6e-6fd5-4bd4-b2bb-5df12393333c","result":"ACCEPTED","acceptanceMs":136.842} 
+[36mINFO[0m[0181] {"runId":"WEEK-R01","day":"miercoles","orderId":"0b03bb46-2145-409c-947a-501bf6284fe6","result":"COMPLETED","acceptanceMs":150.8465,"completionMs":3189,"processingMs":3039,"recovered":true} 
+[36mINFO[0m[0182] {"runId":"WEEK-R01","day":"miercoles","orderId":"6e8b3453-df4e-4cf4-b80e-e29b75a09059","result":"COMPLETED","acceptanceMs":137.8884,"completionMs":2719,"processingMs":2582,"recovered":true} 
+[36mINFO[0m[0183] {"runId":"WEEK-R01","day":"jueves","orderId":"4525ae6e-6fd5-4bd4-b2bb-5df12393333c","result":"COMPLETED","acceptanceMs":136.842,"completionMs":2944,"processingMs":2602,"recovered":true} 
+[36mINFO[0m[0183] {"runId":"WEEK-R01","day":"jueves","orderId":"b306e94f-3aa2-4d0e-87ca-6e59ca14606a","result":"ACCEPTED","acceptanceMs":130.5649} 
+[36mINFO[0m[0185] {"runId":"WEEK-R01","day":"jueves","orderId":"b306e94f-3aa2-4d0e-87ca-6e59ca14606a","result":"COMPLETED","acceptanceMs":130.5649,"completionMs":2323,"processingMs":1997,"recovered":true} 
+[36mINFO[0m[0186] {"runId":"WEEK-R01","day":"jueves","orderId":"b68e41cf-9b9a-476a-bbec-9d1d62d8bdad","result":"ACCEPTED","acceptanceMs":134.7958} 
+[36mINFO[0m[0189] {"runId":"WEEK-R01","day":"jueves","orderId":"b68e41cf-9b9a-476a-bbec-9d1d62d8bdad","result":"COMPLETED","acceptanceMs":134.7958,"completionMs":3064,"processingMs":2724,"recovered":true} 
+[36mINFO[0m[0189] {"runId":"WEEK-R01","day":"jueves","orderId":"6629a1b2-e44d-4a80-968c-47eecdb03ca1","result":"ACCEPTED","acceptanceMs":134.021} 
+[36mINFO[0m[0191] {"runId":"WEEK-R01","day":"jueves","orderId":"6629a1b2-e44d-4a80-968c-47eecdb03ca1","result":"COMPLETED","acceptanceMs":134.021,"completionMs":1939,"processingMs":1603,"recovered":true} 
+[36mINFO[0m[0192] {"runId":"WEEK-R01","day":"jueves","orderId":"8ed4d754-d01d-4c5d-8df7-83acbf8526b1","result":"ACCEPTED","acceptanceMs":131.371} 
+[36mINFO[0m[0195] {"runId":"WEEK-R01","day":"jueves","orderId":"183711de-77b7-4aa8-b00a-536c3e62db4f","result":"ACCEPTED","acceptanceMs":137.3581} 
+[36mINFO[0m[0195] {"runId":"WEEK-R01","day":"jueves","orderId":"8ed4d754-d01d-4c5d-8df7-83acbf8526b1","result":"COMPLETED","acceptanceMs":131.371,"completionMs":3206,"processingMs":2873,"recovered":true} 
+[36mINFO[0m[0197] {"runId":"WEEK-R01","day":"jueves","orderId":"183711de-77b7-4aa8-b00a-536c3e62db4f","result":"COMPLETED","acceptanceMs":137.3581,"completionMs":2506,"processingMs":2168,"recovered":true} 
+[36mINFO[0m[0198] {"runId":"WEEK-R01","day":"jueves","orderId":"a093eb75-dcd2-4104-a579-b0d443c42477","result":"ACCEPTED","acceptanceMs":146.5897} 
+[36mINFO[0m[0201] {"runId":"WEEK-R01","day":"jueves","orderId":"afef6a9b-e8fc-49bb-952b-266c3b962f24","result":"ACCEPTED","acceptanceMs":135.1025} 
+[36mINFO[0m[0201] {"runId":"WEEK-R01","day":"jueves","orderId":"a093eb75-dcd2-4104-a579-b0d443c42477","result":"COMPLETED","acceptanceMs":146.5897,"completionMs":3394,"processingMs":3026,"recovered":true} 
+[36mINFO[0m[0202] {"runId":"WEEK-R01","day":"jueves","orderId":"afef6a9b-e8fc-49bb-952b-266c3b962f24","result":"COMPLETED","acceptanceMs":135.1025,"completionMs":1724,"processingMs":1384,"recovered":true} 
+[36mINFO[0m[0204] {"runId":"WEEK-R01","day":"jueves","orderId":"1b629ae8-4e2e-4ef0-bf2c-9032036b44a0","result":"ACCEPTED","acceptanceMs":135.5979} 
+[36mINFO[0m[0206] {"runId":"WEEK-R01","day":"jueves","orderId":"1b629ae8-4e2e-4ef0-bf2c-9032036b44a0","result":"COMPLETED","acceptanceMs":135.5979,"completionMs":2785,"processingMs":2439,"recovered":true} 
+[36mINFO[0m[0207] {"runId":"WEEK-R01","day":"jueves","orderId":"61bec473-d071-4328-9e00-db12f9888907","result":"ACCEPTED","acceptanceMs":138.6275} 
+[36mINFO[0m[0208] {"runId":"WEEK-R01","day":"jueves","orderId":"61bec473-d071-4328-9e00-db12f9888907","result":"COMPLETED","acceptanceMs":138.6275,"completionMs":1829,"processingMs":1476,"recovered":true} 
+[36mINFO[0m[0210] {"runId":"WEEK-R01","day":"jueves","orderId":"56e6d12c-1719-48b0-ad57-c82e3a240bb6","result":"ACCEPTED","acceptanceMs":138.7475} 
+[36mINFO[0m[0211] {"runId":"WEEK-R01","day":"jueves","orderId":"56e6d12c-1719-48b0-ad57-c82e3a240bb6","result":"COMPLETED","acceptanceMs":138.7475,"completionMs":1687,"processingMs":1548,"recovered":true} 
+[36mINFO[0m[0213] {"runId":"WEEK-R01","day":"jueves","orderId":"6ccd06c0-88b8-49c8-8bbb-b09972e12a6c","result":"ACCEPTED","acceptanceMs":131.4717} 
+[31mERRO[0m[0245] {"runId":"WEEK-R01","day":"jueves","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0245] {"runId":"WEEK-R01","day":"jueves","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0245] {"runId":"WEEK-R01","day":"jueves","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0245] {"runId":"WEEK-R01","day":"jueves","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0245] {"runId":"WEEK-R01","day":"jueves","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0245] {"runId":"WEEK-R01","day":"jueves","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0245] {"runId":"WEEK-R01","day":"jueves","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0245] {"runId":"WEEK-R01","day":"jueves","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0245] {"runId":"WEEK-R01","day":"jueves","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0245] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0245] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0247] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0248] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0249] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0250] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0251] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0253] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0254] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0255] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0256] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0257] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0259] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0260] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0261] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0262] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0263] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0265] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0266] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0267] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0268] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0269] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0271] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0272] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0273] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0274] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0275] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0277] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0278] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0279] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0280] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0281] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0283] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0284] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0285] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0286] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0287] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0289] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0290] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0291] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0292] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0293] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0295] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0296] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0297] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0298] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0299] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0300] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0300] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0301] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0301] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0301] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0302] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0302] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0303] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0303] {"runId":"WEEK-R01","day":"viernes","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0303] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0304] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0304] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0305] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0306] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0306] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0307] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0307] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0308] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0309] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0309] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0310] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0310] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0311] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0312] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0312] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0313] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0313] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0314] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0315] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0315] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0316] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0316] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0317] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0318] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0318] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0319] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0319] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0320] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0321] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0321] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0322] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0322] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0323] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0324] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0324] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0325] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0325] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0326] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0327] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0327] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0328] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0328] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0329] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0330] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0330] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0331] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0331] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0332] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0333] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0333] {"runId":"WEEK-R01","day":"jueves","orderId":"6ccd06c0-88b8-49c8-8bbb-b09972e12a6c","result":"FAILED","reason":"Completion timeout"} 
+[31mERRO[0m[0333] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0334] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0334] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0335] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0336] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0336] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0337] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0337] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0338] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0339] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0339] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0340] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0340] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0341] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0342] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0342] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0343] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0343] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0344] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0345] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0345] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0346] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0346] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0347] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0348] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0348] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0349] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0349] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0350] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0351] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0351] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0352] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0352] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0353] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0354] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0354] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0355] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0355] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0356] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0357] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0357] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0358] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0358] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0359] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0360] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0360] {"runId":"WEEK-R01","day":"sabado","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0360] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0361] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0362] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0363] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0364] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0365] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0366] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0366] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0367] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0368] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0369] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0370] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0371] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0372] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0373] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0373] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0374] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0375] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0376] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0377] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0378] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0378] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0379] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0380] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0381] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0382] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0383] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0384] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0384] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0385] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0386] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0387] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0388] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0389] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0390] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0390] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0391] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0392] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0393] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0394] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0395] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0396] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0396] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0397] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0398] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0399] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0400] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0401] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0402] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0403] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0403] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0404] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0405] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0406] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0407] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0408] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0408] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0409] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0410] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0411] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0412] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0413] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0414] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0414] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0415] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0416] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0417] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0418] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0419] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 
+[31mERRO[0m[0420] {"runId":"WEEK-R01","day":"domingo","orderId":null,"result":"FAILED","reason":"HTTP 401"} 

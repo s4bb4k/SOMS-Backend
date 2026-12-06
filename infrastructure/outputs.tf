@@ -102,3 +102,42 @@ output "publisher_event_source_mapping_state" {
   description = "Publisher event source mapping state"
   value       = aws_lambda_event_source_mapping.publisher.state
 }
+
+output "worker_role_name" {
+  description = "IAM role name for the Lambda Worker"
+  value       = aws_iam_role.worker.name
+}
+
+output "worker_role_arn" {
+  description = "IAM role ARN for the Lambda Worker"
+  value       = aws_iam_role.worker.arn
+}
+
+# ==================================================
+# Lambda Worker Outputs
+# ==================================================
+
+output "worker_function_name" {
+  description = "Name of the Lambda Worker"
+  value       = aws_lambda_function.worker.function_name
+}
+
+output "worker_function_arn" {
+  description = "ARN of the Lambda Worker"
+  value       = aws_lambda_function.worker.arn
+}
+
+output "worker_log_group_name" {
+  description = "CloudWatch log group for the Lambda Worker"
+  value       = aws_cloudwatch_log_group.worker.name
+}
+
+output "worker_event_source_mapping_uuid" {
+  description = "UUID of the SQS event source mapping"
+  value       = aws_lambda_event_source_mapping.worker.uuid
+}
+
+output "worker_event_source_mapping_state" {
+  description = "State of the SQS event source mapping"
+  value       = aws_lambda_event_source_mapping.worker.state
+}

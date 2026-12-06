@@ -46,3 +46,57 @@ resource "aws_lambda_function" "publisher" {
     aws_cloudwatch_log_group.publisher
   ]
 }
+
+# ==================================================
+# Lambda Worker CloudWatch Log Group
+# ==================================================
+
+resource "aws_cloudwatch_log_group" "worker" {
+  name              = "/aws/lambda/${var.project_name}-${var.environment}-worker"
+  retention_in_days = 7
+}
+
+# ==================================================
+# Lambda Worker
+# ==================================================
+
+resource "aws_lambda_function" "worker" {
+  function_name = "${var.project_name}-${var.environment}-worker"
+
+  description = "Processes asynchronous order events from Amazon SQS"
+
+  role = aws_iam_role.worker.arn
+
+  runtime = "java21"
+
+  handler = "org.springframework.cloud.function.adapter.aws.FunctionInvoker::handleRequest"
+
+  architectures = ["x86_64"]
+
+  memory_size = 512
+
+  timeout = 30
+
+  filename = "${path.module}/../soms-worker/target/soms-worker-0.0.1-SNAPSHOT-aws.jar"
+
+  source_code_hash = filebase64sha256(
+    "${path.module}/../soms-worker/target/soms-worker-0.0.1-SNAPSHOT-aws.jar"
+  )
+
+  ephemeral_storage {
+    size = 512
+  }
+
+  environment {
+    variables = {
+      ORDERS_TABLE_NAME = aws_dynamodb_table.orders.name
+      MAIN_CLASS        = "com.soms.worker.SomsWorkerApplication"
+    }
+  }
+
+  depends_on = [
+    aws_iam_role_policy.worker,
+    aws_iam_role_policy_attachment.worker_logs,
+    aws_cloudwatch_log_group.worker
+  ]
+}

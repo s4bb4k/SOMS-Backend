@@ -1,0 +1,10 @@
+{
+  "Records": [
+    {
+      "messageId": "TEST-FAILED-001",
+      "body": "invalid-json",
+      "eventSource": "aws:sqs",
+      "awsRegion": "us-east-2"
+    }
+  ]
+}

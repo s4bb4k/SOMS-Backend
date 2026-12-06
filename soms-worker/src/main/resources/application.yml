@@ -3,3 +3,11 @@ spring:
     name: soms-worker
   main:
     web-application-type: none
+  cloud:
+    function:
+      definition: sqsOrderFunction
+
+aws:
+  region: ${AWS_REGION:us-east-2}
+  dynamodb:
+    table-name: ${ORDERS_TABLE_NAME:soms-dev-orders}

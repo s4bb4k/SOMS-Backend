@@ -45,3 +45,29 @@ resource "aws_lambda_event_source_mapping" "publisher" {
     aws_sqs_queue_policy.orders_eventbridge
   ]
 }
+
+# ==================================================
+# SQS -> Lambda Worker
+# ==================================================
+
+resource "aws_lambda_event_source_mapping" "worker" {
+
+  event_source_arn = aws_sqs_queue.orders.arn
+
+  function_name = aws_lambda_function.worker.arn
+
+  enabled = true
+
+  batch_size = 10
+
+  maximum_batching_window_in_seconds = 0
+
+  function_response_types = [
+    "ReportBatchItemFailures"
+  ]
+
+  depends_on = [
+    aws_iam_role_policy.worker,
+    aws_iam_role_policy_attachment.worker_logs
+  ]
+}
